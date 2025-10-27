@@ -70,18 +70,33 @@
 // }
 
 // switch statemente............................
-var a=10;
-switch (a){
-    case 10:
-        console.log("I am in 10.");
-        break
-    case 6:
-        console.log("I am in 6.");
-        break
-    case 2:
-        console.log('I am in 2.');
-        break
-    default:
-        console.log("Valu is not found.");
+// var a=10;
+// switch (a){
+//     case 10:
+//         console.log("I am in 10.");
+//         break
+//     case 6:
+//         console.log("I am in 6.");
+//         break
+//     case 2:
+//         console.log('I am in 2.');
+//         break
+//     default:
+//         console.log("Valu is not found.");
         
-}
+// }
+
+//date------------
+// var MyTime = new Date();
+// console.log(MyTime.toDateString());
+// console.log(MyTime.toTimeString());
+// console.log(MyTime.toLocaleTimeString());
+// console.log(MyTime.getTimezoneOffset());
+
+//array--------------
+var Fd = ['jin' ,'jimin' ,'suga','jhope','rm'];
+//Fd.push('jk','v');
+//Fd.pop[2];
+//Fd.shift();
+Fd.unshift();
+console.log(Fd);
